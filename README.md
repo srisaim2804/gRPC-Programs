@@ -1,6 +1,6 @@
 # Distributed Programming using gRPC
 
-This repository contains a subset of problems from Assignment-4 of the Distributed Systems course, taken in Monsoon'24 semester at IIIT Hyderabad. These algorithms have been implemented in a distributed setting using gRPC, in C++ and Python.
+<!-- This repository contains a subset of problems from Assignment-4 of the Distributed Systems course, taken in Monsoon'24 semester at IIIT Hyderabad. These algorithms have been implemented in a distributed setting using gRPC, in C++ and Python. -->
 
 Note that comments to indicate what each block of code does have been provided in the source code for each of these programs.
 1. [K Nearest Neighbours](#k-nearest-neighbours)
